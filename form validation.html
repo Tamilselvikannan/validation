@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    
+    <div class="box">
+        <h1 class="r">REGISTER</h1>
+        <div class="container">
+            <label class="username">username</label>
+            <input type="text" placeholder="username">
+        </div>
+         <div class="container">
+            <label class="email">email</label>
+            <input type="email" placeholder="email">
+        </div> 
+        <div class="container">
+            <label class="password">password</label>
+            <input type="password" placeholder="password">
+         </div>
+         <div class="container">
+            <label class="cpassword">confirm password</label>
+            <input type="password" placeholder="confirm password">
+        </div>
+        <button class="submit">submit</button>
+
+    </div>
+</body>
+<style>
+    .box{
+        width:450px;
+        height:auto;
+        border: 2px double whitesmoke;
+        padding: 15px;
+        margin-top: 20vh;
+        box-shadow: 10px 10px 50px;
+        box-sizing:content-box;
+    }
+.container{
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+}
+.submit{
+    padding: 5px;
+    margin:25px;
+    width: 380px;
+    border-radius: 10px;
+}
+.r{
+    margin-left:120px;
+    color:dark;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 40px;
+    font-weight: bold;
+    text-shadow: 5px 0 10px white;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(blue.jpg);
+    background-size: cover;
+    backdrop-filter: blur(10px);
+}
+input{
+    padding:10px;
+    border-color: skyblue;
+    border-radius: 5px;
+}
+.submit{
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    cursor: pointer;
+     color:white;
+    background-color: blue;
+}
+.username{
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size:25px ;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.email{
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size:25px ;
+     font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.password{
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size:25px ;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+} 
+.cpassword{
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size:25px ;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+</style>
+</html>
